@@ -36,7 +36,7 @@
 
   networking.networkmanager.enable = true;
 
-  users.users.duffnshmrt = {
+  users.users.nixos = {
     isNormalUser = true;
     description = "Duff";
     extraGroups = [ "networkmanager" "wheel" ];
@@ -62,7 +62,7 @@
       ];
     };
  
-  fileSystems."/home/duffnshmrt/Games" = {
+  fileSystems."/home/nixos/Games" = {
     device = "/dev/disk/by-uuid/28192776-a19f-47c7-91c6-93bc2f909ea4";
     fsType = "ext4";
   };
