@@ -38,7 +38,7 @@
 
   users.users.nixos = {
     isNormalUser = true;
-    description = "Duff";
+    description = "NixOS User";
     extraGroups = [ "networkmanager" "wheel" ];
   };
 
